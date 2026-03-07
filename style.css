@@ -5,7 +5,7 @@
 }
 body{
     background-color: #051950f3;
-    font-family: Arial, sans-serif;
+    font-family: "Tourney", sans-serif;
 }
 header{
     background-color: #051950f3;
@@ -18,7 +18,7 @@ header{
 nav {
     background: #341656;
     overflow: hidden;
-    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-family: "Tourney", sans-serif;
     color: white;
     padding: 10px 0;
     border-radius: 5px;
@@ -34,6 +34,7 @@ section{
     }
 h1, h2 {
     margin: 10px 0;
+    
 }
 .text{
     color: white;
